@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Napoli | Luxury Experience</title>
+    
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="background-overlay"></div>
+
+    <div class="main-wrapper">
+        
+        <header>
+            <div class="logo">Bella Napoli <span class="gold-text">Gold</span></div>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="#">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#pizze" class="dropbtn">Menu ▾</a>
+                        <div class="dropdown-content">
+                            <a href="#pizze">Pizze Gourmet</a>
+                            <a href="#vini">Vini Pregiati</a>
+                            <a href="#dolci">Dolci della Casa</a>
+                        </div>
+                    </li>
+                    <li><a href="#recensioni">Dicono di Noi</a></li>
+                    <li><a href="#contatti">Prenotazioni</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- HERO -->
+        <section class="hero">
+            <h1 class="hidden">L'Arte della Pizza</h1>
+            <p class="subtitle hidden">Un'esperienza culinaria senza tempo.</p>
+            <div class="divider hidden"></div>
+            <a href="#pizze" class="btn-gold hidden">Scopri il Gusto</a>
+        </section>
+
+        <!-- PIZZE -->
+        <section id="pizze" class="content-section">
+            <h2 class="hidden">Pizze Gourmet</h2>
+            <p class="intro-text hidden">Ingredienti DOP e passione verace.</p>
+            
+            <div class="menu-grid">
+                <div class="pizza-card hidden">
+                    <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pizza Regina">
+                    <div class="info">
+                        <h3>Regina Margherita</h3>
+                        <p>Bufala Campana DOP, Pomodoro San Marzano, Olio EVO.</p>
+                        <span class="price">€ 12.00</span>
+                    </div>
+                </div>
+                <div class="pizza-card hidden">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pizza Tartufo">
+                    <div class="info">
+                        <h3>Tartufo & Porcini</h3>
+                        <p>Crema di tartufo nero, funghi porcini, scaglie di parmigiano.</p>
+                        <span class="price">€ 18.00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- VINI -->
+        <section id="vini" class="content-section">
+            <div class="divider hidden"></div>
+            <h2 class="hidden">La Cantina</h2>
+            <p class="intro-text hidden">Rossi corposi e bianchi fruttati.</p>
+            
+            <div class="menu-grid">
+                <div class="pizza-card hidden">
+                    <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Vino Rosso">
+                    <div class="info">
+                        <h3>Aglianico del Taburno</h3>
+                        <p>Rosso rubino, intenso e speziato. Annata 2018.</p>
+                        <span class="price">€ 24.00</span>
+                    </div>
+                </div>
+                <div class="pizza-card hidden">
+                    <img src="https://images.unsplash.com/photo-1585553616435-2dc0a54e271d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Vino Bianco">
+                    <div class="info">
+                        <h3>Greco di Tufo</h3>
+                        <p>Bianco secco, fresco e minerale. Annata 2021.</p>
+                        <span class="price">€ 20.00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DOLCI -->
+        <section id="dolci" class="content-section">
+            <div class="divider hidden"></div>
+            <h2 class="hidden">Dolci della Tradizione</h2>
+            <p class="intro-text hidden">Il finale perfetto.</p>
+            
+            <div class="menu-grid">
+                <div class="pizza-card hidden">
+                    <img src="https://images.unsplash.com/photo-1603532648955-039310d9ed75?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Babà">
+                    <div class="info">
+                        <h3>Babà al Rhum</h3>
+                        <p>Soffice pasta lievitata inzuppata nel rhum, con panna.</p>
+                        <span class="price">€ 7.00</span>
+                    </div>
+                </div>
+                <div class="pizza-card hidden">
+                    <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Tiramisù">
+                    <div class="info">
+                        <h3>Tiramisù Scomposto</h3>
+                        <p>Crema al mascarpone, savoiardi artigianali e caffè.</p>
+                        <span class="price">€ 8.00</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NUOVA SEZIONE RECENSIONI -->
+        <section id="recensioni" class="content-section dark-section">
+            <h2 class="hidden">Dicono di Noi</h2>
+            <div class="reviews-grid">
+                <div class="review-card hidden">
+                    <p class="stars">★★★★★</p>
+                    <p>"La miglior pizza che abbia mai mangiato fuori da Napoli. Servizio impeccabile."</p>
+                    <p class="author">- Marco R.</p>
+                </div>
+                <div class="review-card hidden">
+                    <p class="stars">★★★★★</p>
+                    <p>"Location da sogno ed eleganza unica. Il vino Aglianico era superbo."</p>
+                    <p class="author">- Giulia S.</p>
+                </div>
+                <div class="review-card hidden">
+                    <p class="stars">★★★★★</p>
+                    <p>"Perfetto per una cena romantica. Torneremo sicuramente."</p>
+                    <p class="author">- Luca e Anna</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATTI CON MAPPA -->
+        <section id="contatti" class="content-section">
+            <h2 class="hidden">Vieni a trovarci</h2>
+            
+            <!-- Contenitore flessibile: Form a sinistra, Mappa a destra -->
+            <div class="contact-container hidden">
+                <form id="contactForm">
+                    <h3>Prenota un tavolo</h3>
+                    <div class="form-group">
+                        <label>Nome e Cognome</label>
+                        <input type="text" id="nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <button type="submit" class="btn-gold full-width">Conferma</button>
+                </form>
+
+                <!-- Mappa incorporata (Google Maps Embed) -->
+                <div class="map-box">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3017.854986686319!2d14.24624131541016!3d40.83999897931817!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x133b0866db7a5e3d%3A0x54b5f2509252d011!2sPiazza%20del%20Plebiscito!5e0!3m2!1sit!2sit!4v1683045000000!5m2!1sit!2sit" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER RICCO -->
+        <footer>
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>Bella Napoli Gold</h4>
+                    <p>Eccellenza e tradizione dal 1990.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Orari</h4>
+                    <p>Lun - Dom: 19:00 - 23:30</p>
+                    <p>Martedì chiuso</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Contatti</h4>
+                    <p>Via Roma 1, Napoli</p>
+                    <p>info@bellanapoli.gold</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Bella Napoli Gold Experience.</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="JavaScript/scipt.js"></script>
+</body>
+</html>
